@@ -2,10 +2,10 @@
 
 Datos registrados por la estación meteorológica personal **EB7BWD**
 (identificador **ICHICL111** en Weather Underground), situada en **Chiclana de la Frontera, Andalucía**
-(36.420°N, 6.156°W). Las horas están en hora local de **Europe/Madrid**, con el cambio
+(36.422°N, 6.156°W). Las horas están en hora local de **Europe/Madrid**, con el cambio
 de hora de verano incluido.
 
-Última actualización: 08/12/2026 19:29.
+Última actualización: 09/12/2026 10:16.
 
 Si reutilizas estos datos, cita la fuente: *Estación meteorológica EB7BWD (PWS ICHICL111)*.
 
