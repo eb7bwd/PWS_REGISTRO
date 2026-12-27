@@ -5,7 +5,7 @@ Datos registrados por la estación meteorológica personal **EB7BWD**
 (36.422°N, 6.156°W). Las horas están en hora local de **Europe/Madrid**, con el cambio
 de hora de verano incluido.
 
-Última actualización: 27/12/2026 05:40.
+Última actualización: 28/12/2026 00:35.
 
 Si reutilizas estos datos, cita la fuente: *Estación meteorológica EB7BWD (PWS ICHICL111)*.
 
