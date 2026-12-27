@@ -25,8 +25,6 @@ h1, h2, h3, h4 { font-family: var(--titulos); font-weight: normal; line-height: 
 
 /* --- Cielo --- */
 .cielo { position: relative; height: clamp(300px, 33vw, 440px); overflow: hidden; border-bottom: 1px solid color-mix(in srgb, var(--brillo) 34%, var(--fondo)); }
-.cielo a, .cielo a:hover { position: absolute; inset: 0; display: block; background: none; outline: 0; }
-.cielo a:focus-visible { background: none; outline: 2px solid var(--brillo); outline-offset: -4px; }
 .cielo canvas { display: block; width: 100%; height: 100%; touch-action: pan-y; }
 
 /* --- Cabecera --- */
@@ -55,6 +53,7 @@ header h1 { font-size: clamp(34px, 4.4vw, 58px); margin: 10px 0 0; text-wrap: ba
 .year-title { display: flex; align-items: center; gap: 1ch; font-size: clamp(44px, 5vw, 68px); margin: 0 0 26px; }
 .year-title:after { content: ""; flex: 1; border-top: 3px double var(--tenue); }
 .sub-title { font-size: 30px; margin: 0 0 24px; }
+.sub-title .en-curso { font-size: 22px; color: var(--luz); }
 details.month { border: 0; }
 .stats-grid + details.month { margin-top: 44px; }
 details.month > summary {
