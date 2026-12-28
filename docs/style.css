@@ -134,6 +134,18 @@ footer p { margin: 0; }
 .datos .ficheros { display: grid; grid-template-columns: repeat(auto-fill, minmax(8.5ch, 1fr)); gap: 2px 1ch; padding: 8px 0 20px; }
 .datos .ficheros a { padding: 6px 0; text-decoration: none; }
 
+/* --- Averias de sensores --- */
+.averias { padding: 18px 0 0; }
+.averia { border: 1px solid var(--luz); border-left-width: 6px; padding: 14px 18px 15px; margin: 0 0 14px; background: color-mix(in srgb, var(--luz) 7%, var(--fondo)); }
+.averia h2 { font-size: 29px; color: var(--luz); margin: 0 0 6px; }
+.averia h2:before { content: "[!] "; }
+.averia p { margin: 0; max-width: 75ch; }
+.averia.arreglada { border-color: var(--tenue); background: none; } .averia.arreglada h2 { color: var(--brillo); } .averia.arreglada h2:before { content: "[ok] "; }
+.nota-averia { border-left: 6px solid var(--luz); padding: 2px 0 2px 14px; margin: 14px 0; max-width: 75ch; }
+.nota-averia b { color: var(--luz); font-weight: normal; }
+.con-averia { color: var(--luz); }
+.daily-date small.falla { color: var(--luz); }
+
 /* --- Pantallas --- */
 @media (max-width: 760px) {
   .cielo { height: clamp(272px, 84vw, 340px); }

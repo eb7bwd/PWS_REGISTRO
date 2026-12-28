@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#040e09">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ubuntu+Mono:ital,wght@0,400;0,700;1,400&amp;family=VT323&amp;display=swap">
-  <link rel="stylesheet" href="style.css?v=60cdc03f">
+  <link rel="stylesheet" href="style.css?v=aba2dd2b">
 </head>
 <body>
   <div class="cielo"><canvas id="lluvia" data-nombre="EB7BWD"></canvas></div>
@@ -17,12 +17,17 @@
       <p class="conexion"><span>*** Conectado a EB7BWD, <span id="hora-utc">--:--</span> UTC</span>
         <button id="lluvia-boton" type="button"><kbd>L</kbd><span> parar la lluvia</span></button></p>
       <h1>Estación Meteorológica EB7BWD</h1>
-      <p class="parte-texto" id="parte-texto">El último parte es del 27 de diciembre: ni una gota, rachas de hasta 13,4 km/h y entre 6,7 y 10,5 °C.</p>
-      <script type="application/json" id="ultimo-parte">{"fecha": "27 de diciembre", "max": "10,5 °C", "min": "6,7 °C", "agua": "0,0 mm", "viento": "13,4 km/h", "humedad": "99 %", "presion": "1020,8 hPa", "sol": "08:35 / 18:16"}</script>
+      <p class="parte-texto" id="parte-texto">El último parte es del 27 de diciembre: ni una gota y rachas de hasta 13,4 km/h.</p>
+      <script type="application/json" id="ultimo-parte">{"fecha": "27 de diciembre", "agua": "0,0 mm", "viento": "13,4 km/h", "presion": "1020,8 hPa", "sol": "08:35 / 18:16"}</script>
       <p class="subtitle">Chiclana de la Frontera, Andalucía (36.422°N, 6.156°W)</p>
-      <p class="update">Última actualización: 28/12/2026 00:35</p>
+      <p class="update">Última actualización: 28/12/2026 03:04</p>
     </div>
   </header>
+  <section class="averias" aria-label="Avisos de la estación">
+    <div class="container">
+      <article class="averia"><h2>Avería del termómetro y del higrómetro</h2><p>El termómetro y el higrómetro dan valores falsos desde el 27 de diciembre de 2026. Estoy trabajando en ello. Hasta que lo arregle, la temperatura, el punto de rocío y la humedad no son fiables.</p></article>
+    </div>
+  </section>
   <nav class="year-nav" aria-label="Menú">
     <div class="container">
       <div class="year-buttons">
@@ -38,6 +43,7 @@
   <section id="y2026" class="year-section">
     <h2 class="year-title">2026</h2>
     <h3 class="sub-title">Informe anual <span class="en-curso">(año en curso, hasta el 27/12)</span></h3>
+    <p class="nota-averia"><b>⚠ Sensor averiado.</b> Desde el 27/12, el termómetro y el higrómetro dan valores falsos: la temperatura, el punto de rocío y la humedad no son fiables.</p>
     <div class="stats-grid">
       <div class="stat-card">
         <h3>Evolución de Temperaturas</h3>
@@ -81,7 +87,8 @@
       </div>
     </div>
     <details class="month" id="y2026m12" open>
-      <summary><span class="mes">Diciembre 2026 <span class="en-curso">(en curso)</span></span><span class="puntos"></span><span class="marca"><span class="largo">informe y </span>23 días</span></summary>
+      <summary><span class="mes">Diciembre 2026 <span class="en-curso">(en curso)</span></span><span class="puntos"></span><span class="marca"><span class="con-averia" title="Algún sensor falló este mes">⚠</span> <span class="largo">informe y </span>23 días</span></summary>
+      <p class="nota-averia"><b>⚠ Sensor averiado.</b> Desde el 27, el termómetro y el higrómetro dan valores falsos: la temperatura, el punto de rocío y la humedad no son fiables.</p>
       <div class="stats-grid">
       <div class="stat-card">
         <h3>Evolución de Temperaturas</h3>
@@ -154,7 +161,7 @@
           <a class="daily-card" href="img/2026/12/diarias/24.png" target="_blank" title="Gráfica diaria del 24 de diciembre de 2026"><img src="img/2026/12/diarias/mini/24.png" alt="Gráfica diaria 24/12/2026" loading="lazy"><span class="daily-date">24 dic</span></a>
           <a class="daily-card" href="img/2026/12/diarias/25.png" target="_blank" title="Gráfica diaria del 25 de diciembre de 2026"><img src="img/2026/12/diarias/mini/25.png" alt="Gráfica diaria 25/12/2026" loading="lazy"><span class="daily-date">25 dic</span></a>
           <a class="daily-card" href="img/2026/12/diarias/26.png" target="_blank" title="Gráfica diaria del 26 de diciembre de 2026"><img src="img/2026/12/diarias/mini/26.png" alt="Gráfica diaria 26/12/2026" loading="lazy"><span class="daily-date">26 dic</span></a>
-          <a class="daily-card" href="img/2026/12/diarias/27.png" target="_blank" title="Gráfica diaria del 27 de diciembre de 2026"><img src="img/2026/12/diarias/mini/27.png" alt="Gráfica diaria 27/12/2026" loading="lazy"><span class="daily-date">27 dic</span></a>
+          <a class="daily-card" href="img/2026/12/diarias/27.png" target="_blank" title="Gráfica diaria del 27 de diciembre de 2026"><img src="img/2026/12/diarias/mini/27.png" alt="Gráfica diaria 27/12/2026" loading="lazy"><span class="daily-date">27 dic<small class="falla">⚠ temperatura, humedad</small></span></a>
         </div>
       </div>
     </details>

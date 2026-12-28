@@ -5,7 +5,7 @@ Datos registrados por la estación meteorológica personal **EB7BWD**
 (36.422°N, 6.156°W). Las horas están en hora local de **Europe/Madrid**, con el cambio
 de hora de verano incluido.
 
-Última actualización: 28/12/2026 00:35.
+Última actualización: 28/12/2026 03:04.
 
 Si reutilizas estos datos, cita la fuente: *Estación meteorológica EB7BWD (PWS ICHICL111)*.
 
@@ -116,6 +116,7 @@ Una celda vacía significa que ese día no hay ese dato.
 | `atardecer` | Hora del atardecer (cálculo astronómico, hora local) | HH:MM |
 | `horas_luz` | Duración del día, del amanecer al atardecer | horas |
 | `horas_sol` | Horas de sol registradas (radiación > 120 W/m², aproximación) | horas |
+| `poco_fiable` | Qué no es fiable ese día porque fallaba su sensor (vacía = todo bien; si son varias cosas, separadas por punto y coma) | — |
 
 Las horas de luz y de sol van en horas decimales: `14.50` son 14 horas y 30 minutos.
 
@@ -138,6 +139,16 @@ print(resumen[["fecha", "temp_max", "temp_min", "precipitacion"]].head())
 dia = pd.read_csv("2026/07/01.csv")
 dia["Temperature"] = dia["Temperature"].str.extract(r"(-?\d+\.?\d*)", expand=False).astype(float)
 ```
+
+
+## Averías de sensores
+
+Días en los que algún sensor no funcionaba bien. Los registros se publican tal como llegaron; en `resumen_diario_AAAA.csv`
+la columna `poco_fiable` dice qué medidas no hay que creerse ese día (y si se apartaron de los cálculos, su celda está vacía).
+
+| Desde | Hasta | Sensor | Qué no es fiable | Qué le pasaba |
+|---|---|---|---|---|
+| 2026-12-27 | sigue averiado | termómetro, higrómetro | la temperatura, el punto de rocío, la humedad | Da valores falsos |
 
 ## Calidad de los datos
 
