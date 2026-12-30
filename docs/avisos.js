@@ -1,7 +1,7 @@
 /* Avisos de averías de la estación. Lo escribe el programa cada vez que publica la web: no lo edites.
    En el blog, un gadget HTML/JavaScript con <div id="avisos-estacion"></div> y este fichero enseña el aviso. */
 (function () {
-  var AVISOS = [{"titulo": "Avería del termómetro y del higrómetro", "texto": "El termómetro y el higrómetro dan valores falsos desde el 27 de diciembre de 2026. Estoy trabajando en ello. Hasta que lo arregle, la temperatura, el punto de rocío y la humedad no son fiables.", "arreglada": false}, {"titulo": "Avería del pluviómetro", "texto": "El pluviómetro falla a ratos desde el 28 de diciembre de 2026. Estoy trabajando en ello. Hasta que lo arregle, la cantidad de lluvia no es fiable. Esos datos no cuentan en las medias, los récords ni los totales de los informes.", "arreglada": false}];
+  var AVISOS = [{"titulo": "Avería del termómetro y del higrómetro", "texto": "El termómetro y el higrómetro dan valores falsos desde el 27 de diciembre de 2026. Estoy trabajando en ello. Hasta que lo arregle, la temperatura, el punto de rocío y la humedad no son fiables.", "arreglada": false}, {"titulo": "Arreglado: el pluviómetro", "texto": "El pluviómetro falló a ratos del 28 al 29 de diciembre de 2026. Ya funciona bien. En esos días, la cantidad de lluvia no es fiable. Esos datos no cuentan en las medias, los récords ni los totales de los informes.", "arreglada": true}];
   function pinta() {
     var caja = document.getElementById('avisos-estacion');
     if (!caja) { return; }

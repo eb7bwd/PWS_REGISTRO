@@ -5,7 +5,7 @@ Datos registrados por la estación meteorológica personal **EB7BWD**
 (36.422°N, 6.156°W). Las horas están en hora local de **Europe/Madrid**, con el cambio
 de hora de verano incluido.
 
-Última actualización: 30/12/2026 00:35.
+Última actualización: 30/12/2026 12:28.
 
 Si reutilizas estos datos, cita la fuente: *Estación meteorológica EB7BWD (PWS ICHICL111)*.
 
@@ -148,7 +148,7 @@ la columna `poco_fiable` dice qué medidas no hay que creerse ese día (y si se 
 
 | Desde | Hasta | Sensor | Qué no es fiable | Qué le pasaba |
 |---|---|---|---|---|
-| 2026-12-28 | sigue averiado | pluviómetro | la cantidad de lluvia | Falla a ratos |
+| 2026-12-28 | 2026-12-29 | pluviómetro | la cantidad de lluvia | Falla a ratos |
 | 2026-12-27 | sigue averiado | termómetro, higrómetro | la temperatura, el punto de rocío, la humedad | Da valores falsos |
 
 ## Calidad de los datos
