@@ -8,6 +8,7 @@
   --brillo: #8dffa9;
   --tenue: #5fa476;
   --luz: #ffb454;
+  --vecina: #7cc4ff;
   --tam: 18px;
   --titulos: VT323, "Lucida Console", Consolas, monospace;
   --cuerpo: "Ubuntu Mono", "DejaVu Sans Mono", Consolas, Menlo, monospace;
@@ -145,6 +146,8 @@ footer p { margin: 0; }
 .nota-averia b { color: var(--luz); font-weight: normal; }
 .con-averia { color: var(--luz); }
 .daily-date small.falla { color: var(--luz); }
+.nota-vecina { border-left: 6px solid var(--vecina); padding: 2px 0 2px 14px; margin: 14px 0; max-width: 75ch; }
+.nota-vecina b, .con-vecina, .daily-date small.vecina { color: var(--vecina); font-weight: normal; }
 
 /* --- Pantallas --- */
 @media (max-width: 760px) {

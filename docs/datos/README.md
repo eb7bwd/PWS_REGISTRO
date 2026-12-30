@@ -5,7 +5,7 @@ Datos registrados por la estación meteorológica personal **EB7BWD**
 (36.422°N, 6.156°W). Las horas están en hora local de **Europe/Madrid**, con el cambio
 de hora de verano incluido.
 
-Última actualización: 30/12/2026 14:15.
+Última actualización: 30/12/2026 21:32.
 
 Si reutilizas estos datos, cita la fuente: *Estación meteorológica EB7BWD (PWS ICHICL111)*.
 
@@ -117,6 +117,7 @@ Una celda vacía significa que ese día no hay ese dato.
 | `horas_luz` | Duración del día, del amanecer al atardecer | horas |
 | `horas_sol` | Horas de sol registradas (radiación > 120 W/m², aproximación) | horas |
 | `poco_fiable` | Qué no es fiable ese día porque fallaba su sensor (vacía = todo bien; si son varias cosas, separadas por punto y coma) | — |
+| `de_otra_estacion` | Qué medidas de ese día son, en todo o en parte, de la estación vecina porque faltaban o fallaban las de esta («todo» = el día entero; vacía = ninguna) | — |
 
 Las horas de luz y de sol van en horas decimales: `14.50` son 14 horas y 30 minutos.
 
@@ -143,13 +144,48 @@ dia["Temperature"] = dia["Temperature"].str.extract(r"(-?\d+\.?\d*)", expand=Fal
 
 ## Averías de sensores
 
-Días en los que algún sensor no funcionaba bien. Los registros se publican tal como llegaron; en `resumen_diario_AAAA.csv`
+Días en los que algún sensor no funcionaba bien. Los registros se publican tal como llegaron, menos los que se dicen más abajo, en «Días con datos de otra estación»; en `resumen_diario_AAAA.csv`
 la columna `poco_fiable` dice qué medidas no hay que creerse ese día (y si se apartaron de los cálculos, su celda está vacía).
 
 | Desde | Hasta | Sensor | Qué no es fiable | Qué le pasaba |
 |---|---|---|---|---|
 | 2026-12-28 | 2026-12-29 | pluviómetro | la cantidad de lluvia | Falla a ratos |
 | 2026-12-27 | 2026-12-30 | termómetro, higrómetro | la temperatura, el punto de rocío, la humedad | Da valores falsos |
+
+## Días con datos de otra estación
+
+Cuando no hay datos de esta estación, o tenía un sensor averiado, se han usado los de la estación vecina **EA7JHK (ICHICL113)**
+([su página en Weather Underground](https://www.wunderground.com/dashboard/pws/ICHICL113)), con permiso de su dueño. Si los reutilizas, cítala también.
+
+- En esos ficheros `DD.csv` hay una columna más, `Source`. Vacía: todo el registro es de esta estación. Con el identificador
+  de la otra: todo el registro es suyo. Con el identificador y una lista de columnas: solo esas son suyas.
+- En `resumen_diario_AAAA.csv` lo dice la columna `de_otra_estacion`.
+- La presión va ajustada al barómetro de esta estación (entre los dos hay una diferencia fija de calibración). Lo demás, tal
+  como lo midió la otra.
+
+| Desde | Hasta | Cuánto |
+|---|---|---|
+| 2026-12-27 | 2026-12-30 | En parte |
+| 2026-12-14 | 2026-12-17 | Día entero |
+| 2026-12-13 | 2026-12-13 | En parte |
+| 2026-10-11 | 2026-10-12 | En parte |
+| 2026-08-17 | 2026-08-17 | En parte |
+| 2026-06-27 | 2026-08-16 | Día entero |
+| 2026-06-26 | 2026-06-26 | En parte |
+| 2026-05-14 | 2026-05-14 | En parte |
+| 2025-12-04 | 2025-12-04 | Día entero |
+| 2025-11-29 | 2025-11-29 | Día entero |
+| 2025-11-20 | 2025-11-20 | Día entero |
+| 2025-11-14 | 2025-11-14 | Día entero |
+| 2025-11-06 | 2025-11-06 | Día entero |
+| 2025-10-29 | 2025-10-29 | Día entero |
+| 2025-10-27 | 2025-10-27 | Día entero |
+| 2025-10-22 | 2025-10-22 | Día entero |
+| 2025-10-15 | 2025-10-15 | Día entero |
+| 2025-08-27 | 2025-08-27 | En parte |
+| 2025-05-05 | 2025-05-05 | En parte |
+| 2025-04-08 | 2025-04-08 | En parte |
+| 2025-01-31 | 2025-01-31 | En parte |
 
 ## Calidad de los datos
 

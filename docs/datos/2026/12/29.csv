@@ -1,289 +1,289 @@
-Time,Temperature,Dew Point,Humidity,Wind,Speed,Gust,Pressure,Precip. Rate.,Precip. Accum.,UV,Solar
-12:04 AM,--,-9.0°C,1 %,NE,0.4 km/h,3.9 km/h,1020.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-12:09 AM,--,-9.0°C,1 %,ENE,1.6 km/h,6.3 km/h,1020.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-12:14 AM,--,-9.0°C,1 %,SSE,0.8 km/h,2.1 km/h,1020.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-12:19 AM,--,-9.0°C,1 %,ESE,2.2 km/h,7.9 km/h,1020.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-12:24 AM,--,-9.0°C,1 %,SW,0.2 km/h,2.1 km/h,1020.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-12:29 AM,--,-9.0°C,1 %,SW,0.5 km/h,0.6 km/h,1020.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-12:33 AM,--,-9.0°C,1 %,SW,0.5 km/h,0.6 km/h,1020.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-12:39 AM,--,-9.0°C,1 %,SW,0.5 km/h,0.6 km/h,1020.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-12:44 AM,--,-9.0°C,1 %,SW,0.5 km/h,0.6 km/h,1020.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-12:49 AM,--,-9.0°C,1 %,SSW,0.7 km/h,3.9 km/h,1020.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-12:54 AM,--,-9.0°C,1 %,SSE,0.5 km/h,4.7 km/h,1019.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-12:59 AM,--,-9.0°C,1 %,SSE,0.9 km/h,2.1 km/h,1019.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-1:04 AM,--,-9.0°C,1 %,SE,1.2 km/h,3.1 km/h,1019.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-1:09 AM,--,-9.0°C,1 %,S,0.0 km/h,3.1 km/h,1019.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-1:14 AM,--,-9.0°C,1 %,ESE,0.2 km/h,4.7 km/h,1019.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-1:19 AM,--,-9.0°C,1 %,N,0.6 km/h,3.2 km/h,1019.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-1:24 AM,--,-9.0°C,1 %,S,0.3 km/h,1.4 km/h,1019.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-1:29 AM,--,-9.0°C,1 %,SE,0.5 km/h,3.9 km/h,1019.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-1:33 AM,--,-9.0°C,1 %,SE,1.3 km/h,5.5 km/h,1019.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-1:39 AM,--,-9.0°C,1 %,SSE,0.8 km/h,3.1 km/h,1019.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-1:44 AM,--,-9.0°C,1 %,ENE,1.1 km/h,4.0 km/h,1019.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-1:49 AM,--,-9.0°C,1 %,E,0.7 km/h,6.3 km/h,1019.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-1:54 AM,--,-9.0°C,1 %,N,0.2 km/h,2.1 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-1:59 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-2:04 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-2:09 AM,--,-9.0°C,1 %,SW,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-2:14 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-2:19 AM,--,-9.0°C,1 %,SSW,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-2:24 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-2:29 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-2:33 AM,--,-9.0°C,1 %,ENE,0.0 km/h,0.6 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-2:39 AM,--,-9.0°C,1 %,S,0.6 km/h,3.9 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-2:44 AM,--,-9.0°C,1 %,ESE,0.6 km/h,4.7 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-2:49 AM,--,-9.0°C,1 %,SSW,0.5 km/h,2.1 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-2:54 AM,--,-9.0°C,1 %,NNE,0.4 km/h,3.9 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-2:59 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-3:04 AM,--,-9.0°C,1 %,S,0.0 km/h,1.4 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-3:09 AM,--,-9.0°C,1 %,SSE,0.0 km/h,0.6 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-3:14 AM,--,-9.0°C,1 %,SSE,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-3:19 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-3:24 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-3:29 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-3:33 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-3:39 AM,--,-9.0°C,1 %,E,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-3:44 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-3:49 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-3:54 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-3:59 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-4:04 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-4:09 AM,--,-9.0°C,1 %,SSW,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-4:14 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-4:19 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1018.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-4:24 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-4:29 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-4:34 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-4:39 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-4:44 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1018.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-4:49 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1018.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-4:54 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-4:59 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-5:04 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-5:09 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-5:14 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-5:18 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-5:24 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-5:29 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-5:34 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-5:39 AM,--,-9.0°C,1 %,SSW,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-5:44 AM,--,-9.0°C,1 %,SSW,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-5:49 AM,--,-9.0°C,1 %,SSW,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-5:54 AM,--,-9.0°C,1 %,SW,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-5:59 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-6:04 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-6:09 AM,--,-9.0°C,1 %,SSW,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-6:14 AM,--,-9.0°C,1 %,ENE,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-6:18 AM,--,-9.0°C,1 %,NE,0.0 km/h,0.6 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-6:24 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-6:29 AM,--,-9.0°C,1 %,SW,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-6:34 AM,--,-9.0°C,1 %,SSW,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-6:39 AM,--,-9.0°C,1 %,SSW,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-6:44 AM,--,-9.0°C,1 %,SSW,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-6:49 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-6:53 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-6:59 AM,--,-9.0°C,1 %,SSW,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-7:04 AM,--,-9.0°C,1 %,SW,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-7:09 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-7:14 AM,--,-9.0°C,1 %,SSW,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-7:19 AM,--,-9.0°C,1 %,NNW,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-7:24 AM,--,-9.0°C,1 %,NNW,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-7:28 AM,--,-9.0°C,1 %,WNW,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-7:34 AM,--,-9.0°C,1 %,SSE,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-7:39 AM,--,-9.0°C,1 %,SSW,0.0 km/h,0.0 km/h,1018.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-7:44 AM,--,-9.0°C,1 %,SSW,0.0 km/h,0.0 km/h,1018.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-7:49 AM,--,-9.0°C,1 %,WNW,0.0 km/h,0.0 km/h,1018.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-7:54 AM,--,-9.0°C,1 %,SW,0.0 km/h,0.0 km/h,1018.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-7:59 AM,--,-9.0°C,1 %,SSW,0.0 km/h,0.0 km/h,1018.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-8:04 AM,--,-9.0°C,1 %,N,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-8:09 AM,--,-9.0°C,1 %,SSW,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-8:14 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,0.1 w/m²
-8:19 AM,--,-9.0°C,1 %,SSW,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,0.3 w/m²
-8:24 AM,--,-9.0°C,1 %,SSE,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,0.9 w/m²
-8:28 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,1.3 w/m²
-8:34 AM,--,-9.0°C,1 %,WSW,0.0 km/h,0.0 km/h,1019.0 hPa,1.3 mm,0.0 mm,0,2.2 w/m²
-8:39 AM,--,-9.0°C,1 %,SSW,0.0 km/h,0.0 km/h,1019.0 hPa,1.3 mm,0.0 mm,0,3.7 w/m²
-8:44 AM,--,-9.0°C,1 %,ESE,0.0 km/h,0.6 km/h,1019.0 hPa,1.3 mm,0.0 mm,0,5.5 w/m²
-8:49 AM,--,-9.0°C,1 %,SE,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,8.0 w/m²
-8:54 AM,--,-9.0°C,1 %,W,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,11.1 w/m²
-8:59 AM,--,-9.0°C,1 %,SW,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,13.3 w/m²
-9:04 AM,--,-9.0°C,1 %,W,0.0 km/h,0.6 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,15.6 w/m²
-9:09 AM,--,-9.0°C,1 %,N,0.0 km/h,0.6 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,18.2 w/m²
-9:14 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,20.2 w/m²
-9:19 AM,--,-9.0°C,1 %,SSW,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,21.8 w/m²
-9:24 AM,--,-9.0°C,1 %,SSW,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,24.7 w/m²
-9:28 AM,--,-9.0°C,1 %,SW,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,26.2 w/m²
-9:34 AM,--,-9.0°C,1 %,SSE,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,28.0 w/m²
-9:39 AM,--,-9.0°C,1 %,WSW,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,32.5 w/m²
-9:44 AM,--,-9.0°C,1 %,NNW,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,38.5 w/m²
-9:49 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,42.9 w/m²
-9:54 AM,--,-9.0°C,1 %,NE,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,46.2 w/m²
-9:59 AM,--,-9.0°C,1 %,SSW,0.1 km/h,0.6 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,49.7 w/m²
-10:04 AM,--,-9.0°C,1 %,W,0.0 km/h,0.6 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,54.5 w/m²
-10:09 AM,--,-9.0°C,1 %,SSW,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,57.5 w/m²
-10:14 AM,--,-9.0°C,1 %,SE,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,1,61.5 w/m²
-10:19 AM,--,-9.0°C,1 %,SSW,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,1,65.6 w/m²
-10:24 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1019.6 hPa,0.0 mm,0.0 mm,1,70.3 w/m²
-10:29 AM,--,-9.0°C,1 %,ENE,0.0 km/h,0.0 km/h,1019.6 hPa,0.0 mm,0.0 mm,1,74.3 w/m²
-10:34 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1019.6 hPa,0.0 mm,0.0 mm,1,81.4 w/m²
-10:39 AM,--,-9.0°C,1 %,SSW,0.0 km/h,0.0 km/h,1019.6 hPa,0.0 mm,0.0 mm,1,88.5 w/m²
-10:44 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,1,96.4 w/m²
-10:49 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,1,106.5 w/m²
-10:54 AM,--,-9.0°C,1 %,WSW,0.0 km/h,0.6 km/h,1019.3 hPa,0.0 mm,0.0 mm,1,114.5 w/m²
-10:59 AM,--,-9.0°C,1 %,S,0.0 km/h,0.6 km/h,1019.3 hPa,0.0 mm,0.0 mm,1,128.8 w/m²
-11:03 AM,--,-9.0°C,1 %,S,0.0 km/h,0.6 km/h,1019.6 hPa,0.0 mm,0.0 mm,1,145.6 w/m²
-11:09 AM,--,-9.0°C,1 %,S,0.0 km/h,0.6 km/h,1019.6 hPa,0.0 mm,0.0 mm,1,167.6 w/m²
-11:14 AM,--,-9.0°C,1 %,SSW,0.0 km/h,0.0 km/h,1019.6 hPa,0.0 mm,0.0 mm,2,189.0 w/m²
-11:19 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1019.6 hPa,0.0 mm,0.0 mm,2,197.5 w/m²
-11:24 AM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1019.6 hPa,0.0 mm,0.0 mm,2,205.1 w/m²
-11:29 AM,--,-9.0°C,1 %,S,0.2 km/h,2.1 km/h,1019.6 hPa,0.0 mm,0.0 mm,2,205.1 w/m²
-11:34 AM,--,-9.0°C,1 %,SSW,0.8 km/h,3.1 km/h,1019.6 hPa,0.0 mm,0.0 mm,2,206.6 w/m²
-11:39 AM,--,-9.0°C,1 %,S,1.0 km/h,5.5 km/h,1019.6 hPa,0.0 mm,0.0 mm,2,212.3 w/m²
-11:44 AM,--,-9.0°C,1 %,SE,0.3 km/h,2.1 km/h,1019.6 hPa,0.0 mm,0.0 mm,2,220.3 w/m²
-11:49 AM,--,-9.0°C,1 %,SSE,0.1 km/h,3.1 km/h,1019.6 hPa,0.0 mm,0.0 mm,2,227.1 w/m²
-11:54 AM,--,-9.0°C,1 %,SSW,0.2 km/h,7.1 km/h,1019.6 hPa,0.0 mm,0.0 mm,2,233.6 w/m²
-11:59 AM,--,-9.0°C,1 %,SW,1.5 km/h,7.9 km/h,1019.6 hPa,0.0 mm,0.0 mm,2,240.8 w/m²
-12:03 PM,--,-9.0°C,1 %,SSW,0.0 km/h,1.4 km/h,1019.3 hPa,0.0 mm,0.0 mm,2,246.1 w/m²
-12:09 PM,--,-9.0°C,1 %,SE,0.5 km/h,3.9 km/h,1019.3 hPa,0.0 mm,0.0 mm,2,252.1 w/m²
-12:14 PM,--,-9.0°C,1 %,E,1.4 km/h,10.9 km/h,1019.3 hPa,0.0 mm,0.0 mm,2,255.3 w/m²
-12:19 PM,--,-9.0°C,1 %,SSW,3.1 km/h,7.1 km/h,1019.3 hPa,0.0 mm,0.0 mm,2,258.3 w/m²
-12:24 PM,--,-9.0°C,1 %,S,3.3 km/h,10.9 km/h,1019.3 hPa,0.0 mm,0.0 mm,2,261.6 w/m²
-12:29 PM,--,-9.0°C,1 %,S,5.2 km/h,19.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,2,263.2 w/m²
-12:34 PM,--,-9.0°C,1 %,WSW,2.6 km/h,7.9 km/h,1019.3 hPa,0.0 mm,0.0 mm,2,272.1 w/m²
-12:39 PM,--,-9.0°C,1 %,ESE,1.5 km/h,3.5 km/h,1019.3 hPa,0.0 mm,0.0 mm,2,273.7 w/m²
-12:44 PM,--,-9.0°C,1 %,ESE,4.2 km/h,10.3 km/h,1019.0 hPa,0.0 mm,0.0 mm,2,276.5 w/m²
-12:49 PM,--,-9.0°C,1 %,NNE,2.3 km/h,6.3 km/h,1019.0 hPa,0.0 mm,0.0 mm,2,283.2 w/m²
-12:54 PM,--,-9.0°C,1 %,SW,1.2 km/h,9.5 km/h,1019.0 hPa,0.0 mm,0.0 mm,2,284.6 w/m²
-12:59 PM,--,-9.0°C,1 %,S,3.4 km/h,11.7 km/h,1019.0 hPa,0.0 mm,0.0 mm,2,287.8 w/m²
-1:04 PM,--,-9.0°C,1 %,E,2.7 km/h,6.3 km/h,1018.3 hPa,0.0 mm,0.0 mm,2,289.8 w/m²
-1:09 PM,--,-9.0°C,1 %,S,2.5 km/h,6.3 km/h,1018.3 hPa,0.0 mm,0.0 mm,2,291.2 w/m²
-1:14 PM,--,-9.0°C,1 %,NW,3.9 km/h,12.6 km/h,1018.3 hPa,0.0 mm,0.0 mm,2,295.1 w/m²
-1:19 PM,--,-9.0°C,1 %,S,3.6 km/h,7.1 km/h,1018.0 hPa,0.0 mm,0.0 mm,3,294.8 w/m²
-1:24 PM,--,-9.0°C,1 %,SSE,2.3 km/h,10.9 km/h,1018.0 hPa,0.0 mm,0.0 mm,2,300.1 w/m²
-1:29 PM,--,-9.0°C,1 %,S,3.5 km/h,10.9 km/h,1018.0 hPa,0.0 mm,0.0 mm,2,299.7 w/m²
-1:34 PM,--,-9.0°C,1 %,S,2.5 km/h,7.1 km/h,1018.0 hPa,0.0 mm,0.0 mm,2,300.8 w/m²
-1:38 PM,--,-9.0°C,1 %,SSE,4.5 km/h,10.3 km/h,1018.0 hPa,0.0 mm,0.0 mm,2,297.1 w/m²
-1:44 PM,--,-9.0°C,1 %,SSE,4.4 km/h,6.3 km/h,1018.0 hPa,0.0 mm,0.0 mm,2,298.1 w/m²
-1:49 PM,--,-9.0°C,1 %,SE,4.9 km/h,10.3 km/h,1018.0 hPa,0.0 mm,0.0 mm,2,298.3 w/m²
-1:54 PM,--,-9.0°C,1 %,S,2.1 km/h,9.5 km/h,1017.6 hPa,0.0 mm,0.0 mm,2,296.2 w/m²
-1:59 PM,--,-9.0°C,1 %,SSE,3.5 km/h,8.7 km/h,1017.6 hPa,0.0 mm,0.0 mm,2,297.3 w/m²
-2:04 PM,--,-9.0°C,1 %,SSE,1.7 km/h,8.7 km/h,1017.6 hPa,0.0 mm,0.0 mm,2,289.7 w/m²
-2:09 PM,--,-9.0°C,1 %,ESE,0.8 km/h,3.9 km/h,1017.6 hPa,0.0 mm,0.0 mm,2,287.1 w/m²
-2:14 PM,--,-9.0°C,1 %,ESE,1.1 km/h,4.7 km/h,1017.6 hPa,0.0 mm,0.0 mm,2,286.0 w/m²
-2:19 PM,--,-9.0°C,1 %,ENE,2.2 km/h,7.1 km/h,1017.6 hPa,0.0 mm,0.0 mm,2,280.6 w/m²
-2:24 PM,--,-9.0°C,1 %,N,2.6 km/h,12.6 km/h,1017.6 hPa,0.0 mm,0.0 mm,2,276.8 w/m²
-2:29 PM,--,-9.0°C,1 %,S,0.6 km/h,2.1 km/h,1017.3 hPa,0.0 mm,0.0 mm,2,271.7 w/m²
-2:34 PM,--,-9.0°C,1 %,ESE,2.1 km/h,4.7 km/h,1017.3 hPa,0.0 mm,0.0 mm,2,268.2 w/m²
-2:38 PM,--,-9.0°C,1 %,S,3.2 km/h,7.1 km/h,1017.3 hPa,0.0 mm,0.0 mm,2,264.7 w/m²
-2:44 PM,--,-9.0°C,1 %,S,2.4 km/h,4.7 km/h,1017.3 hPa,0.0 mm,0.0 mm,2,261.3 w/m²
-2:49 PM,--,-9.0°C,1 %,S,2.0 km/h,6.3 km/h,1017.3 hPa,0.0 mm,0.0 mm,2,256.1 w/m²
-2:54 PM,--,-9.0°C,1 %,SSW,4.3 km/h,10.9 km/h,1017.3 hPa,0.0 mm,0.0 mm,2,252.8 w/m²
-2:59 PM,--,-9.0°C,1 %,SW,6.2 km/h,10.9 km/h,1017.3 hPa,0.0 mm,0.0 mm,2,247.3 w/m²
-3:04 PM,--,-9.0°C,1 %,SW,5.1 km/h,10.3 km/h,1017.3 hPa,0.0 mm,0.0 mm,2,238.3 w/m²
-3:09 PM,--,-9.0°C,1 %,SSW,2.9 km/h,6.3 km/h,1017.3 hPa,0.0 mm,0.0 mm,2,235.3 w/m²
-3:14 PM,--,-9.0°C,1 %,SSW,5.3 km/h,10.3 km/h,1017.3 hPa,0.0 mm,0.0 mm,2,224.6 w/m²
-3:19 PM,--,-9.0°C,1 %,SSW,2.1 km/h,4.7 km/h,1017.3 hPa,0.0 mm,0.0 mm,2,223.0 w/m²
-3:24 PM,--,-9.0°C,1 %,SW,5.0 km/h,10.9 km/h,1017.3 hPa,0.0 mm,0.0 mm,2,217.1 w/m²
-3:29 PM,--,-9.0°C,1 %,SSW,4.7 km/h,10.3 km/h,1017.3 hPa,0.0 mm,0.0 mm,2,205.5 w/m²
-3:34 PM,--,-9.0°C,1 %,SSW,3.4 km/h,7.9 km/h,1017.3 hPa,0.0 mm,0.0 mm,2,197.6 w/m²
-3:38 PM,--,-9.0°C,1 %,SSW,3.2 km/h,6.3 km/h,1017.3 hPa,0.0 mm,0.0 mm,1,188.6 w/m²
-3:44 PM,--,-9.0°C,1 %,SW,3.6 km/h,8.7 km/h,1017.3 hPa,0.0 mm,0.0 mm,1,187.3 w/m²
-3:49 PM,--,-9.0°C,1 %,SW,4.9 km/h,8.7 km/h,1017.3 hPa,0.0 mm,0.0 mm,1,173.3 w/m²
-3:54 PM,--,-9.0°C,1 %,SW,5.1 km/h,9.5 km/h,1017.3 hPa,0.0 mm,0.0 mm,1,163.3 w/m²
-3:59 PM,--,-9.0°C,1 %,S,3.7 km/h,6.3 km/h,1017.3 hPa,0.0 mm,0.0 mm,1,152.0 w/m²
-4:04 PM,--,-9.0°C,1 %,SW,2.7 km/h,6.3 km/h,1017.3 hPa,0.0 mm,0.0 mm,1,152.0 w/m²
-4:09 PM,--,-9.0°C,1 %,SSW,2.0 km/h,7.1 km/h,1017.3 hPa,0.0 mm,0.0 mm,1,140.5 w/m²
-4:14 PM,--,-9.0°C,1 %,SSW,3.7 km/h,12.6 km/h,1017.3 hPa,0.0 mm,0.0 mm,1,132.6 w/m²
-4:19 PM,--,-9.0°C,1 %,SSE,3.8 km/h,7.1 km/h,1017.3 hPa,0.0 mm,0.0 mm,1,126.0 w/m²
-4:24 PM,--,-9.0°C,1 %,SSW,4.0 km/h,10.9 km/h,1017.3 hPa,0.0 mm,0.0 mm,1,121.5 w/m²
-4:29 PM,--,-9.0°C,1 %,SW,2.3 km/h,8.7 km/h,1017.3 hPa,0.0 mm,0.0 mm,1,107.8 w/m²
-4:34 PM,--,-9.0°C,1 %,WSW,3.8 km/h,11.7 km/h,1017.3 hPa,0.0 mm,0.0 mm,1,107.3 w/m²
-4:38 PM,--,-9.0°C,1 %,SSW,2.7 km/h,4.7 km/h,1017.3 hPa,0.0 mm,0.0 mm,1,100.6 w/m²
-4:44 PM,--,-9.0°C,1 %,SSW,3.2 km/h,8.7 km/h,1017.3 hPa,0.0 mm,0.0 mm,1,93.8 w/m²
-4:49 PM,--,-9.0°C,1 %,W,3.6 km/h,10.9 km/h,1017.3 hPa,0.0 mm,0.0 mm,1,84.9 w/m²
-4:54 PM,--,-9.0°C,1 %,SW,1.9 km/h,7.9 km/h,1017.3 hPa,0.0 mm,0.0 mm,1,79.9 w/m²
-4:59 PM,--,-9.0°C,1 %,SSW,1.2 km/h,7.1 km/h,1017.3 hPa,0.0 mm,0.0 mm,1,71.3 w/m²
-5:04 PM,--,-9.0°C,1 %,W,1.0 km/h,3.9 km/h,1017.3 hPa,0.0 mm,0.0 mm,1,66.0 w/m²
-5:09 PM,--,-9.0°C,1 %,WSW,0.9 km/h,2.1 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,61.0 w/m²
-5:14 PM,--,-9.0°C,1 %,W,1.6 km/h,6.3 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,52.9 w/m²
-5:19 PM,--,-9.0°C,1 %,SSW,0.9 km/h,3.9 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,42.9 w/m²
-5:24 PM,--,-9.0°C,1 %,SW,0.6 km/h,2.1 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,39.9 w/m²
-5:29 PM,--,-9.0°C,1 %,WSW,0.4 km/h,5.5 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,27.8 w/m²
-5:34 PM,--,-9.0°C,1 %,S,0.1 km/h,1.4 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,25.8 w/m²
-5:39 PM,--,-9.0°C,1 %,SSW,0.4 km/h,3.9 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,23.3 w/m²
-5:44 PM,--,-9.0°C,1 %,W,0.0 km/h,2.1 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,21.2 w/m²
-5:49 PM,--,-9.0°C,1 %,W,0.2 km/h,2.1 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,18.7 w/m²
-5:54 PM,--,-9.0°C,1 %,WNW,0.1 km/h,0.5 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,15.8 w/m²
-5:59 PM,--,-9.0°C,1 %,S,0.0 km/h,0.6 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,12.5 w/m²
-6:04 PM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,9.1 w/m²
-6:09 PM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,6.8 w/m²
-6:14 PM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,4.4 w/m²
-6:19 PM,--,-9.0°C,1 %,S,0.0 km/h,0.6 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,2.5 w/m²
-6:24 PM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,1.5 w/m²
-6:29 PM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.7 w/m²
-6:34 PM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.4 w/m²
-6:38 PM,--,-9.0°C,1 %,SW,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.1 w/m²
-6:44 PM,--,-9.0°C,1 %,W,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-6:49 PM,--,-9.0°C,1 %,SSW,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-6:54 PM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-6:59 PM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-7:04 PM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-7:09 PM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-7:13 PM,--,-9.0°C,1 %,SSW,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-7:19 PM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-7:24 PM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-7:29 PM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-7:34 PM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-7:39 PM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-7:44 PM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-7:49 PM,--,-9.0°C,1 %,SSE,0.0 km/h,0.0 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-7:54 PM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-7:59 PM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-8:04 PM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-8:09 PM,--,-9.0°C,1 %,S,0.0 km/h,0.6 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-8:13 PM,--,-9.0°C,1 %,ENE,0.0 km/h,0.0 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-8:19 PM,--,-9.0°C,1 %,SSE,0.0 km/h,0.6 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-8:24 PM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-8:29 PM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-8:34 PM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-8:39 PM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-8:44 PM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-8:49 PM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-8:54 PM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-8:59 PM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-9:04 PM,--,-9.0°C,1 %,S,0.0 km/h,0.6 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-9:09 PM,--,-9.0°C,1 %,SSW,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-9:13 PM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-9:19 PM,--,-9.0°C,1 %,ENE,0.0 km/h,0.6 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-9:24 PM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-9:29 PM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-9:34 PM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-9:39 PM,--,-9.0°C,1 %,S,0.0 km/h,0.6 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-9:44 PM,--,-9.0°C,1 %,S,0.0 km/h,2.1 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-9:48 PM,--,-9.0°C,1 %,N,0.1 km/h,1.4 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-9:54 PM,--,-9.0°C,1 %,NE,0.0 km/h,0.6 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-9:59 PM,--,-9.0°C,1 %,S,0.3 km/h,3.9 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-10:04 PM,--,-9.0°C,1 %,SSE,1.6 km/h,4.7 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-10:09 PM,--,-9.0°C,1 %,S,2.6 km/h,5.5 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-10:14 PM,--,-9.0°C,1 %,S,1.5 km/h,2.6 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-10:19 PM,--,-9.0°C,1 %,S,0.6 km/h,2.1 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-10:24 PM,--,-9.0°C,1 %,S,0.6 km/h,3.9 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-10:29 PM,--,-9.0°C,1 %,S,0.5 km/h,1.4 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-10:34 PM,--,-9.0°C,1 %,S,0.7 km/h,3.1 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-10:39 PM,--,-9.0°C,1 %,S,0.0 km/h,1.4 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-10:44 PM,--,-9.0°C,1 %,ENE,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-10:48 PM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-10:54 PM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-10:59 PM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-11:04 PM,--,-9.0°C,1 %,SSW,0.0 km/h,0.6 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-11:09 PM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-11:14 PM,--,-9.0°C,1 %,SE,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-11:19 PM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-11:24 PM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-11:29 PM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-11:34 PM,--,-9.0°C,1 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-11:39 PM,--,-9.0°C,1 %,SSE,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-11:44 PM,--,-9.0°C,1 %,S,0.0 km/h,0.6 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-11:48 PM,--,-9.0°C,1 %,ESE,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-11:54 PM,--,-9.0°C,1 %,ESE,0.0 km/h,2.1 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
-11:59 PM,--,-9.0°C,1 %,ESE,0.5 km/h,2.1 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²
+Time,Temperature,Dew Point,Humidity,Wind,Speed,Gust,Pressure,Precip. Rate.,Precip. Accum.,UV,Solar,Source
+12:04 AM,12.4°C,10.1°C,86 %,NE,0.4 km/h,3.9 km/h,1020.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+12:09 AM,12.4°C,10.2°C,86 %,ENE,1.6 km/h,6.3 km/h,1020.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+12:14 AM,12.5°C,10.3°C,86 %,SSE,0.8 km/h,2.1 km/h,1020.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+12:19 AM,12.4°C,10.3°C,87 %,ESE,2.2 km/h,7.9 km/h,1020.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+12:24 AM,12.6°C,10.4°C,86 %,SW,0.2 km/h,2.1 km/h,1020.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+12:29 AM,12.6°C,10.3°C,86 %,SW,0.5 km/h,0.6 km/h,1020.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+12:33 AM,12.6°C,10.3°C,86 %,SW,0.5 km/h,0.6 km/h,1020.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+12:39 AM,12.6°C,10.3°C,86 %,SW,0.5 km/h,0.6 km/h,1020.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+12:44 AM,12.6°C,10.3°C,86 %,SW,0.5 km/h,0.6 km/h,1020.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+12:49 AM,12.5°C,10.3°C,86 %,SSW,0.7 km/h,3.9 km/h,1020.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+12:54 AM,12.5°C,10.3°C,87 %,SSE,0.5 km/h,4.7 km/h,1019.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+12:59 AM,12.5°C,10.4°C,87 %,SSE,0.9 km/h,2.1 km/h,1019.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+1:04 AM,12.5°C,10.4°C,87 %,SE,1.2 km/h,3.1 km/h,1019.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+1:09 AM,12.6°C,10.5°C,87 %,S,0.0 km/h,3.1 km/h,1019.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+1:14 AM,12.5°C,10.4°C,87 %,ESE,0.2 km/h,4.7 km/h,1019.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+1:19 AM,12.5°C,10.4°C,87 %,N,0.6 km/h,3.2 km/h,1019.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+1:24 AM,12.5°C,10.4°C,87 %,S,0.3 km/h,1.4 km/h,1019.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+1:29 AM,12.4°C,10.3°C,87 %,SE,0.5 km/h,3.9 km/h,1019.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+1:33 AM,12.4°C,10.3°C,87 %,SE,1.3 km/h,5.5 km/h,1019.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+1:39 AM,12.4°C,10.3°C,87 %,SSE,0.8 km/h,3.1 km/h,1019.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+1:44 AM,12.4°C,10.3°C,87 %,ENE,1.1 km/h,4.0 km/h,1019.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+1:49 AM,12.3°C,10.2°C,87 %,E,0.7 km/h,6.3 km/h,1019.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+1:54 AM,12.3°C,10.2°C,87 %,N,0.2 km/h,2.1 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+1:59 AM,12.2°C,10.1°C,87 %,S,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+2:04 AM,12.0°C,9.9°C,87 %,S,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+2:09 AM,11.5°C,9.4°C,87 %,SW,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+2:14 AM,11.3°C,9.3°C,88 %,S,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+2:19 AM,11.1°C,9.1°C,88 %,SSW,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+2:24 AM,10.9°C,8.9°C,88 %,S,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+2:29 AM,10.8°C,9.0°C,89 %,S,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+2:33 AM,10.9°C,9.2°C,89 %,ENE,0.0 km/h,0.6 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+2:39 AM,11.2°C,9.6°C,90 %,S,0.6 km/h,3.9 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+2:44 AM,11.4°C,9.8°C,90 %,ESE,0.6 km/h,4.7 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+2:49 AM,11.6°C,10.0°C,90 %,SSW,0.5 km/h,2.1 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+2:54 AM,11.7°C,10.0°C,90 %,NNE,0.4 km/h,3.9 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+2:59 AM,11.6°C,9.9°C,90 %,S,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+3:04 AM,11.6°C,9.8°C,89 %,S,0.0 km/h,1.4 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+3:09 AM,11.6°C,9.8°C,89 %,SSE,0.0 km/h,0.6 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+3:14 AM,11.5°C,9.7°C,89 %,SSE,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+3:19 AM,11.2°C,9.4°C,89 %,S,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+3:24 AM,11.0°C,9.2°C,89 %,S,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+3:29 AM,10.8°C,9.1°C,89 %,S,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+3:33 AM,10.8°C,9.2°C,90 %,S,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+3:39 AM,10.8°C,9.3°C,90 %,E,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+3:44 AM,10.8°C,9.3°C,90 %,S,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+3:49 AM,10.9°C,9.5°C,91 %,S,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+3:54 AM,11.0°C,9.6°C,91 %,S,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+3:59 AM,11.1°C,9.7°C,91 %,S,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+4:04 AM,11.2°C,9.7°C,91 %,S,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+4:09 AM,11.3°C,9.9°C,91 %,SSW,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+4:14 AM,11.4°C,10.0°C,91 %,S,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+4:19 AM,11.2°C,9.8°C,91 %,S,0.0 km/h,0.0 km/h,1018.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+4:24 AM,10.9°C,9.3°C,90 %,S,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+4:29 AM,10.5°C,9.1°C,91 %,S,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+4:34 AM,10.7°C,9.2°C,91 %,S,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+4:39 AM,10.4°C,9.0°C,91 %,S,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+4:44 AM,10.2°C,8.7°C,91 %,S,0.0 km/h,0.0 km/h,1018.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+4:49 AM,10.0°C,8.6°C,91 %,S,0.0 km/h,0.0 km/h,1018.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+4:54 AM,9.8°C,8.4°C,91 %,S,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+4:59 AM,9.6°C,8.2°C,91 %,S,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+5:04 AM,9.7°C,8.4°C,91 %,S,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+5:09 AM,9.7°C,8.3°C,91 %,S,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+5:14 AM,9.5°C,8.2°C,91 %,S,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+5:18 AM,9.4°C,8.2°C,92 %,S,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+5:24 AM,9.5°C,8.3°C,92 %,S,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+5:29 AM,9.6°C,8.4°C,92 %,S,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+5:34 AM,9.9°C,8.8°C,93 %,S,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+5:39 AM,10.2°C,9.1°C,93 %,SSW,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+5:44 AM,10.1°C,8.9°C,92 %,SSW,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+5:49 AM,9.8°C,8.6°C,92 %,SSW,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+5:54 AM,9.5°C,8.3°C,92 %,SW,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+5:59 AM,9.4°C,8.2°C,92 %,S,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+6:04 AM,9.4°C,8.3°C,93 %,S,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+6:09 AM,9.3°C,8.2°C,93 %,SSW,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+6:14 AM,9.3°C,8.2°C,93 %,ENE,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+6:18 AM,9.3°C,8.2°C,93 %,NE,0.0 km/h,0.6 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+6:24 AM,9.5°C,8.4°C,93 %,S,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+6:29 AM,9.5°C,8.4°C,93 %,SW,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+6:34 AM,9.3°C,8.2°C,93 %,SSW,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+6:39 AM,9.1°C,8.0°C,93 %,SSW,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+6:44 AM,9.0°C,7.9°C,93 %,SSW,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+6:49 AM,8.9°C,7.8°C,93 %,S,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+6:53 AM,8.8°C,7.7°C,93 %,S,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+6:59 AM,8.8°C,7.7°C,93 %,SSW,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+7:04 AM,8.7°C,7.7°C,93 %,SW,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+7:09 AM,8.8°C,7.7°C,93 %,S,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+7:14 AM,8.8°C,7.7°C,93 %,SSW,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+7:19 AM,8.8°C,7.7°C,93 %,NNW,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+7:24 AM,8.7°C,7.6°C,93 %,NNW,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+7:28 AM,8.7°C,7.6°C,93 %,WNW,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+7:34 AM,8.7°C,7.6°C,93 %,SSE,0.0 km/h,0.0 km/h,1018.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+7:39 AM,8.6°C,7.5°C,93 %,SSW,0.0 km/h,0.0 km/h,1018.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+7:44 AM,8.6°C,7.5°C,93 %,SSW,0.0 km/h,0.0 km/h,1018.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+7:49 AM,8.6°C,7.5°C,93 %,WNW,0.0 km/h,0.0 km/h,1018.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+7:54 AM,8.6°C,7.5°C,93 %,SW,0.0 km/h,0.0 km/h,1018.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+7:59 AM,8.6°C,7.5°C,93 %,SSW,0.0 km/h,0.0 km/h,1018.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+8:04 AM,8.6°C,7.5°C,93 %,N,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+8:09 AM,8.6°C,7.5°C,93 %,SSW,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+8:14 AM,8.5°C,7.4°C,93 %,S,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,0.1 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+8:19 AM,8.5°C,7.4°C,93 %,SSW,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,0.3 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+8:24 AM,8.4°C,7.3°C,93 %,SSE,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,0.9 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+8:28 AM,8.3°C,7.2°C,93 %,S,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,1.3 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+8:34 AM,8.4°C,7.4°C,94 %,WSW,0.0 km/h,0.0 km/h,1019.0 hPa,1.3 mm,0.0 mm,0,2.2 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+8:39 AM,8.5°C,7.5°C,94 %,SSW,0.0 km/h,0.0 km/h,1019.0 hPa,1.3 mm,0.0 mm,0,3.7 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+8:44 AM,8.5°C,7.4°C,93 %,ESE,0.0 km/h,0.6 km/h,1019.0 hPa,1.3 mm,0.0 mm,0,5.5 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+8:49 AM,8.5°C,7.4°C,94 %,SE,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,8.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+8:54 AM,8.5°C,7.5°C,94 %,W,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,11.1 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+8:59 AM,8.5°C,7.5°C,94 %,SW,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,13.3 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+9:04 AM,8.5°C,7.4°C,93 %,W,0.0 km/h,0.6 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,15.6 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+9:09 AM,8.5°C,7.5°C,94 %,N,0.0 km/h,0.6 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,18.2 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+9:14 AM,8.5°C,7.4°C,93 %,S,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,20.2 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+9:19 AM,8.5°C,7.4°C,93 %,SSW,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,21.8 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+9:24 AM,8.5°C,7.4°C,93 %,SSW,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,24.7 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+9:28 AM,8.6°C,7.4°C,93 %,SW,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,26.2 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+9:34 AM,8.7°C,7.6°C,93 %,SSE,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,28.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+9:39 AM,8.9°C,7.8°C,93 %,WSW,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,32.5 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+9:44 AM,9.2°C,8.1°C,93 %,NNW,0.0 km/h,0.0 km/h,1019.0 hPa,0.0 mm,0.0 mm,0,38.5 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+9:49 AM,9.4°C,8.3°C,93 %,S,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,42.9 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+9:54 AM,9.6°C,8.4°C,92 %,NE,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,46.2 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+9:59 AM,9.8°C,8.6°C,92 %,SSW,0.1 km/h,0.6 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,49.7 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+10:04 AM,10.0°C,8.7°C,91 %,W,0.0 km/h,0.6 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,54.5 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+10:09 AM,10.3°C,8.9°C,91 %,SSW,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,0,57.5 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+10:14 AM,10.6°C,9.0°C,90 %,SE,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,1,61.5 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+10:19 AM,10.8°C,9.1°C,89 %,SSW,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,1,65.6 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+10:24 AM,11.1°C,9.2°C,88 %,S,0.0 km/h,0.0 km/h,1019.6 hPa,0.0 mm,0.0 mm,1,70.3 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+10:29 AM,11.2°C,9.2°C,88 %,ENE,0.0 km/h,0.0 km/h,1019.6 hPa,0.0 mm,0.0 mm,1,74.3 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+10:34 AM,11.3°C,9.2°C,87 %,S,0.0 km/h,0.0 km/h,1019.6 hPa,0.0 mm,0.0 mm,1,81.4 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+10:39 AM,11.6°C,9.4°C,87 %,SSW,0.0 km/h,0.0 km/h,1019.6 hPa,0.0 mm,0.0 mm,1,88.5 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+10:44 AM,11.9°C,9.7°C,86 %,S,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,1,96.4 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+10:49 AM,12.1°C,9.8°C,86 %,S,0.0 km/h,0.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,1,106.5 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+10:54 AM,12.5°C,10.0°C,85 %,WSW,0.0 km/h,0.6 km/h,1019.3 hPa,0.0 mm,0.0 mm,1,114.5 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+10:59 AM,12.6°C,10.0°C,84 %,S,0.0 km/h,0.6 km/h,1019.3 hPa,0.0 mm,0.0 mm,1,128.8 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+11:03 AM,12.8°C,10.0°C,83 %,S,0.0 km/h,0.6 km/h,1019.6 hPa,0.0 mm,0.0 mm,1,145.6 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+11:09 AM,13.1°C,10.3°C,83 %,S,0.0 km/h,0.6 km/h,1019.6 hPa,0.0 mm,0.0 mm,1,167.6 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+11:14 AM,13.5°C,10.5°C,82 %,SSW,0.0 km/h,0.0 km/h,1019.6 hPa,0.0 mm,0.0 mm,2,189.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+11:19 AM,14.0°C,10.9°C,81 %,S,0.0 km/h,0.0 km/h,1019.6 hPa,0.0 mm,0.0 mm,2,197.5 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+11:24 AM,15.0°C,11.4°C,79 %,S,0.0 km/h,0.0 km/h,1019.6 hPa,0.0 mm,0.0 mm,2,205.1 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+11:29 AM,15.6°C,11.4°C,76 %,S,0.2 km/h,2.1 km/h,1019.6 hPa,0.0 mm,0.0 mm,2,205.1 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+11:34 AM,16.2°C,11.9°C,76 %,SSW,0.8 km/h,3.1 km/h,1019.6 hPa,0.0 mm,0.0 mm,2,206.6 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+11:39 AM,16.9°C,12.3°C,74 %,S,1.0 km/h,5.5 km/h,1019.6 hPa,0.0 mm,0.0 mm,2,212.3 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+11:44 AM,17.3°C,12.3°C,73 %,SE,0.3 km/h,2.1 km/h,1019.6 hPa,0.0 mm,0.0 mm,2,220.3 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+11:49 AM,17.7°C,12.5°C,72 %,SSE,0.1 km/h,3.1 km/h,1019.6 hPa,0.0 mm,0.0 mm,2,227.1 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+11:54 AM,17.9°C,12.5°C,70 %,SSW,0.2 km/h,7.1 km/h,1019.6 hPa,0.0 mm,0.0 mm,2,233.6 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+11:59 AM,17.8°C,12.3°C,70 %,SW,1.5 km/h,7.9 km/h,1019.6 hPa,0.0 mm,0.0 mm,2,240.8 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+12:03 PM,17.8°C,12.3°C,70 %,SSW,0.0 km/h,1.4 km/h,1019.3 hPa,0.0 mm,0.0 mm,2,246.1 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+12:09 PM,18.2°C,12.3°C,69 %,SE,0.5 km/h,3.9 km/h,1019.3 hPa,0.0 mm,0.0 mm,2,252.1 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+12:14 PM,18.2°C,12.3°C,68 %,E,1.4 km/h,10.9 km/h,1019.3 hPa,0.0 mm,0.0 mm,2,255.3 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+12:19 PM,18.2°C,12.2°C,68 %,SSW,3.1 km/h,7.1 km/h,1019.3 hPa,0.0 mm,0.0 mm,2,258.3 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+12:24 PM,18.2°C,12.2°C,68 %,S,3.3 km/h,10.9 km/h,1019.3 hPa,0.0 mm,0.0 mm,2,261.6 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+12:29 PM,18.1°C,12.0°C,67 %,S,5.2 km/h,19.0 km/h,1019.3 hPa,0.0 mm,0.0 mm,2,263.2 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+12:34 PM,18.1°C,12.0°C,68 %,WSW,2.6 km/h,7.9 km/h,1019.3 hPa,0.0 mm,0.0 mm,2,272.1 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+12:39 PM,18.4°C,12.2°C,67 %,ESE,1.5 km/h,3.5 km/h,1019.3 hPa,0.0 mm,0.0 mm,2,273.7 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+12:44 PM,18.7°C,12.2°C,66 %,ESE,4.2 km/h,10.3 km/h,1019.0 hPa,0.0 mm,0.0 mm,2,276.5 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+12:49 PM,18.6°C,12.1°C,66 %,NNE,2.3 km/h,6.3 km/h,1019.0 hPa,0.0 mm,0.0 mm,2,283.2 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+12:54 PM,19.0°C,12.3°C,65 %,SW,1.2 km/h,9.5 km/h,1019.0 hPa,0.0 mm,0.0 mm,2,284.6 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+12:59 PM,19.5°C,12.5°C,64 %,S,3.4 km/h,11.7 km/h,1019.0 hPa,0.0 mm,0.0 mm,2,287.8 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+1:04 PM,19.6°C,12.5°C,64 %,E,2.7 km/h,6.3 km/h,1018.3 hPa,0.0 mm,0.0 mm,2,289.8 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+1:09 PM,19.4°C,12.3°C,63 %,S,2.5 km/h,6.3 km/h,1018.3 hPa,0.0 mm,0.0 mm,2,291.2 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+1:14 PM,19.5°C,12.3°C,63 %,NW,3.9 km/h,12.6 km/h,1018.3 hPa,0.0 mm,0.0 mm,2,295.1 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+1:19 PM,19.6°C,11.9°C,61 %,S,3.6 km/h,7.1 km/h,1018.0 hPa,0.0 mm,0.0 mm,3,294.8 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+1:24 PM,19.5°C,11.8°C,61 %,SSE,2.3 km/h,10.9 km/h,1018.0 hPa,0.0 mm,0.0 mm,2,300.1 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+1:29 PM,19.4°C,11.6°C,60 %,S,3.5 km/h,10.9 km/h,1018.0 hPa,0.0 mm,0.0 mm,2,299.7 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+1:34 PM,19.5°C,11.6°C,60 %,S,2.5 km/h,7.1 km/h,1018.0 hPa,0.0 mm,0.0 mm,2,300.8 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+1:38 PM,19.7°C,11.5°C,59 %,SSE,4.5 km/h,10.3 km/h,1018.0 hPa,0.0 mm,0.0 mm,2,297.1 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+1:44 PM,19.7°C,11.6°C,60 %,SSE,4.4 km/h,6.3 km/h,1018.0 hPa,0.0 mm,0.0 mm,2,298.1 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+1:49 PM,19.8°C,11.6°C,59 %,SE,4.9 km/h,10.3 km/h,1018.0 hPa,0.0 mm,0.0 mm,2,298.3 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+1:54 PM,19.9°C,11.3°C,58 %,S,2.1 km/h,9.5 km/h,1017.6 hPa,0.0 mm,0.0 mm,2,296.2 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+1:59 PM,20.0°C,11.5°C,58 %,SSE,3.5 km/h,8.7 km/h,1017.6 hPa,0.0 mm,0.0 mm,2,297.3 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+2:04 PM,20.1°C,11.9°C,59 %,SSE,1.7 km/h,8.7 km/h,1017.6 hPa,0.0 mm,0.0 mm,2,289.7 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+2:09 PM,20.0°C,12.0°C,60 %,ESE,0.8 km/h,3.9 km/h,1017.6 hPa,0.0 mm,0.0 mm,2,287.1 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+2:14 PM,20.3°C,12.3°C,60 %,ESE,1.1 km/h,4.7 km/h,1017.6 hPa,0.0 mm,0.0 mm,2,286.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+2:19 PM,20.5°C,12.3°C,59 %,ENE,2.2 km/h,7.1 km/h,1017.6 hPa,0.0 mm,0.0 mm,2,280.6 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+2:24 PM,20.3°C,12.2°C,60 %,N,2.6 km/h,12.6 km/h,1017.6 hPa,0.0 mm,0.0 mm,2,276.8 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+2:29 PM,20.3°C,12.2°C,59 %,S,0.6 km/h,2.1 km/h,1017.3 hPa,0.0 mm,0.0 mm,2,271.7 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+2:34 PM,20.3°C,12.0°C,59 %,ESE,2.1 km/h,4.7 km/h,1017.3 hPa,0.0 mm,0.0 mm,2,268.2 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+2:38 PM,20.2°C,11.9°C,59 %,S,3.2 km/h,7.1 km/h,1017.3 hPa,0.0 mm,0.0 mm,2,264.7 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+2:44 PM,20.3°C,12.6°C,61 %,S,2.4 km/h,4.7 km/h,1017.3 hPa,0.0 mm,0.0 mm,2,261.3 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+2:49 PM,19.7°C,13.1°C,66 %,S,2.0 km/h,6.3 km/h,1017.3 hPa,0.0 mm,0.0 mm,2,256.1 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+2:54 PM,19.2°C,13.0°C,67 %,SSW,4.3 km/h,10.9 km/h,1017.3 hPa,0.0 mm,0.0 mm,2,252.8 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+2:59 PM,18.9°C,13.0°C,68 %,SW,6.2 km/h,10.9 km/h,1017.3 hPa,0.0 mm,0.0 mm,2,247.3 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+3:04 PM,18.7°C,12.8°C,69 %,SW,5.1 km/h,10.3 km/h,1017.3 hPa,0.0 mm,0.0 mm,2,238.3 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+3:09 PM,18.7°C,13.0°C,69 %,SSW,2.9 km/h,6.3 km/h,1017.3 hPa,0.0 mm,0.0 mm,2,235.3 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+3:14 PM,18.7°C,13.1°C,70 %,SSW,5.3 km/h,10.3 km/h,1017.3 hPa,0.0 mm,0.0 mm,2,224.6 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+3:19 PM,18.4°C,13.1°C,71 %,SSW,2.1 km/h,4.7 km/h,1017.3 hPa,0.0 mm,0.0 mm,2,223.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+3:24 PM,18.4°C,13.2°C,71 %,SW,5.0 km/h,10.9 km/h,1017.3 hPa,0.0 mm,0.0 mm,2,217.1 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+3:29 PM,18.4°C,13.2°C,72 %,SSW,4.7 km/h,10.3 km/h,1017.3 hPa,0.0 mm,0.0 mm,2,205.5 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+3:34 PM,18.4°C,13.2°C,72 %,SSW,3.4 km/h,7.9 km/h,1017.3 hPa,0.0 mm,0.0 mm,2,197.6 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+3:38 PM,18.5°C,13.3°C,72 %,SSW,3.2 km/h,6.3 km/h,1017.3 hPa,0.0 mm,0.0 mm,1,188.6 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+3:44 PM,18.4°C,13.3°C,72 %,SW,3.6 km/h,8.7 km/h,1017.3 hPa,0.0 mm,0.0 mm,1,187.3 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+3:49 PM,18.3°C,13.4°C,73 %,SW,4.9 km/h,8.7 km/h,1017.3 hPa,0.0 mm,0.0 mm,1,173.3 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+3:54 PM,18.3°C,13.4°C,73 %,SW,5.1 km/h,9.5 km/h,1017.3 hPa,0.0 mm,0.0 mm,1,163.3 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+3:59 PM,18.4°C,13.5°C,73 %,S,3.7 km/h,6.3 km/h,1017.3 hPa,0.0 mm,0.0 mm,1,152.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+4:04 PM,18.3°C,13.4°C,73 %,SW,2.7 km/h,6.3 km/h,1017.3 hPa,0.0 mm,0.0 mm,1,152.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+4:09 PM,18.2°C,13.5°C,74 %,SSW,2.0 km/h,7.1 km/h,1017.3 hPa,0.0 mm,0.0 mm,1,140.5 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+4:14 PM,18.3°C,13.5°C,73 %,SSW,3.7 km/h,12.6 km/h,1017.3 hPa,0.0 mm,0.0 mm,1,132.6 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+4:19 PM,18.3°C,13.4°C,73 %,SSE,3.8 km/h,7.1 km/h,1017.3 hPa,0.0 mm,0.0 mm,1,126.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+4:24 PM,18.4°C,13.5°C,73 %,SSW,4.0 km/h,10.9 km/h,1017.3 hPa,0.0 mm,0.0 mm,1,121.5 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+4:29 PM,18.5°C,13.4°C,73 %,SW,2.3 km/h,8.7 km/h,1017.3 hPa,0.0 mm,0.0 mm,1,107.8 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+4:34 PM,18.4°C,13.5°C,73 %,WSW,3.8 km/h,11.7 km/h,1017.3 hPa,0.0 mm,0.0 mm,1,107.3 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+4:38 PM,18.2°C,13.4°C,74 %,SSW,2.7 km/h,4.7 km/h,1017.3 hPa,0.0 mm,0.0 mm,1,100.6 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+4:44 PM,18.2°C,13.4°C,74 %,SSW,3.2 km/h,8.7 km/h,1017.3 hPa,0.0 mm,0.0 mm,1,93.8 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+4:49 PM,18.1°C,13.4°C,74 %,W,3.6 km/h,10.9 km/h,1017.3 hPa,0.0 mm,0.0 mm,1,84.9 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+4:54 PM,18.1°C,13.4°C,74 %,SW,1.9 km/h,7.9 km/h,1017.3 hPa,0.0 mm,0.0 mm,1,79.9 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+4:59 PM,18.2°C,13.4°C,74 %,SSW,1.2 km/h,7.1 km/h,1017.3 hPa,0.0 mm,0.0 mm,1,71.3 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+5:04 PM,18.0°C,13.4°C,74 %,W,1.0 km/h,3.9 km/h,1017.3 hPa,0.0 mm,0.0 mm,1,66.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+5:09 PM,17.9°C,13.3°C,74 %,WSW,0.9 km/h,2.1 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,61.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+5:14 PM,17.8°C,13.3°C,75 %,W,1.6 km/h,6.3 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,52.9 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+5:19 PM,17.6°C,13.1°C,75 %,SSW,0.9 km/h,3.9 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,42.9 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+5:24 PM,17.5°C,13.2°C,76 %,SW,0.6 km/h,2.1 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,39.9 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+5:29 PM,17.5°C,13.2°C,76 %,WSW,0.4 km/h,5.5 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,27.8 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+5:34 PM,17.5°C,13.2°C,76 %,S,0.1 km/h,1.4 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,25.8 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+5:39 PM,17.4°C,13.1°C,76 %,SSW,0.4 km/h,3.9 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,23.3 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+5:44 PM,17.2°C,13.0°C,76 %,W,0.0 km/h,2.1 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,21.2 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+5:49 PM,16.9°C,12.8°C,77 %,W,0.2 km/h,2.1 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,18.7 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+5:54 PM,16.6°C,12.8°C,78 %,WNW,0.1 km/h,0.5 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,15.8 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+5:59 PM,16.3°C,12.7°C,79 %,S,0.0 km/h,0.6 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,12.5 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+6:04 PM,16.1°C,12.7°C,80 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,9.1 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+6:09 PM,15.9°C,12.6°C,80 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,6.8 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+6:14 PM,15.8°C,12.5°C,81 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,4.4 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+6:19 PM,15.7°C,12.6°C,82 %,S,0.0 km/h,0.6 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,2.5 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+6:24 PM,15.5°C,12.4°C,82 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,1.5 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+6:29 PM,15.3°C,12.4°C,83 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.7 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+6:34 PM,15.2°C,12.3°C,83 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.4 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+6:38 PM,15.1°C,12.3°C,84 %,SW,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.1 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+6:44 PM,15.0°C,12.3°C,84 %,W,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+6:49 PM,14.8°C,12.2°C,84 %,SSW,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+6:54 PM,14.7°C,12.2°C,85 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+6:59 PM,14.6°C,12.1°C,85 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+7:04 PM,14.4°C,12.0°C,85 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+7:09 PM,14.3°C,12.0°C,86 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+7:13 PM,14.3°C,12.0°C,86 %,SSW,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+7:19 PM,14.2°C,11.8°C,86 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+7:24 PM,14.1°C,12.0°C,87 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+7:29 PM,14.2°C,12.1°C,87 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+7:34 PM,14.3°C,12.0°C,86 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+7:39 PM,14.1°C,11.8°C,86 %,S,0.0 km/h,0.0 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+7:44 PM,14.0°C,11.8°C,86 %,S,0.0 km/h,0.0 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+7:49 PM,14.1°C,11.8°C,86 %,SSE,0.0 km/h,0.0 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+7:54 PM,14.0°C,11.9°C,87 %,S,0.0 km/h,0.0 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+7:59 PM,14.1°C,11.9°C,86 %,S,0.0 km/h,0.0 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+8:04 PM,14.1°C,11.8°C,86 %,S,0.0 km/h,0.0 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+8:09 PM,14.0°C,11.7°C,86 %,S,0.0 km/h,0.6 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+8:13 PM,14.0°C,11.7°C,86 %,ENE,0.0 km/h,0.0 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+8:19 PM,13.9°C,11.6°C,86 %,SSE,0.0 km/h,0.6 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+8:24 PM,13.8°C,11.5°C,86 %,S,0.0 km/h,0.0 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+8:29 PM,13.7°C,11.4°C,86 %,S,0.0 km/h,0.0 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+8:34 PM,13.7°C,11.6°C,87 %,S,0.0 km/h,0.0 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+8:39 PM,13.7°C,11.5°C,87 %,S,0.0 km/h,0.0 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+8:44 PM,13.6°C,11.4°C,87 %,S,0.0 km/h,0.0 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+8:49 PM,13.6°C,11.3°C,86 %,S,0.0 km/h,0.0 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+8:54 PM,13.5°C,11.2°C,86 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+8:59 PM,13.4°C,11.2°C,86 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+9:04 PM,13.4°C,11.1°C,86 %,S,0.0 km/h,0.6 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+9:09 PM,13.3°C,11.0°C,86 %,SSW,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+9:13 PM,13.3°C,11.0°C,86 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+9:19 PM,13.3°C,11.0°C,86 %,ENE,0.0 km/h,0.6 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+9:24 PM,13.4°C,11.1°C,86 %,S,0.0 km/h,0.0 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+9:29 PM,13.3°C,11.0°C,86 %,S,0.0 km/h,0.0 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+9:34 PM,13.2°C,10.9°C,86 %,S,0.0 km/h,0.0 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+9:39 PM,13.2°C,10.9°C,86 %,S,0.0 km/h,0.6 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+9:44 PM,13.2°C,10.9°C,86 %,S,0.0 km/h,2.1 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+9:48 PM,13.2°C,10.7°C,85 %,N,0.1 km/h,1.4 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+9:54 PM,13.2°C,10.6°C,85 %,NE,0.0 km/h,0.6 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+9:59 PM,13.3°C,10.6°C,84 %,S,0.3 km/h,3.9 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+10:04 PM,13.3°C,10.5°C,83 %,SSE,1.6 km/h,4.7 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+10:09 PM,13.3°C,10.3°C,82 %,S,2.6 km/h,5.5 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+10:14 PM,13.2°C,10.4°C,83 %,S,1.5 km/h,2.6 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+10:19 PM,13.2°C,10.4°C,83 %,S,0.6 km/h,2.1 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+10:24 PM,13.3°C,10.5°C,83 %,S,0.6 km/h,3.9 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+10:29 PM,13.3°C,10.6°C,83 %,S,0.5 km/h,1.4 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+10:34 PM,13.4°C,10.6°C,83 %,S,0.7 km/h,3.1 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+10:39 PM,13.3°C,10.5°C,83 %,S,0.0 km/h,1.4 km/h,1017.6 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+10:44 PM,13.3°C,10.5°C,83 %,ENE,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+10:48 PM,13.2°C,10.4°C,84 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+10:54 PM,13.1°C,10.3°C,83 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+10:59 PM,12.8°C,10.2°C,84 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+11:04 PM,12.6°C,10.0°C,84 %,SSW,0.0 km/h,0.6 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+11:09 PM,12.3°C,9.9°C,85 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+11:14 PM,12.2°C,9.8°C,85 %,SE,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+11:19 PM,12.1°C,9.8°C,86 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+11:24 PM,12.0°C,9.8°C,86 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+11:29 PM,12.0°C,9.8°C,86 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+11:34 PM,11.7°C,9.5°C,86 %,S,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+11:39 PM,11.3°C,9.1°C,86 %,SSE,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+11:44 PM,11.3°C,9.2°C,87 %,S,0.0 km/h,0.6 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+11:48 PM,11.4°C,9.4°C,88 %,ESE,0.0 km/h,0.0 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+11:54 PM,11.4°C,9.4°C,88 %,ESE,0.0 km/h,2.1 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
+11:59 PM,11.4°C,9.4°C,88 %,ESE,0.5 km/h,2.1 km/h,1017.3 hPa,0.0 mm,0.0 mm,0,0.0 w/m²,"ICHICL113: Temperature, Dew Point, Humidity"
