@@ -1,0 +1,2 @@
+fecha,tipo,temp_max,temp_min,temp_media,punto_rocio_medio,humedad_max,humedad_min,humedad_media,presion_max,presion_min,presion_media,viento_medio,viento_max,racha_max,precipitacion,uv_max,radiacion_max,amanecer,atardecer,horas_luz,horas_sol,poco_fiable,de_otra_estacion
+2027-01-01,detallado,14.9,6.0,10.4,6.0,86.0,54.0,74.7,1022.4,1019.3,1020.1,2.1,7.7,20.6,0.0,3.0,302.2,08:36,18:19,9.72,5.75,,temperatura;humedad

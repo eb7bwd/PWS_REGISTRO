@@ -5,7 +5,7 @@ Datos registrados por la estación meteorológica personal **EB7BWD**
 (36.422°N, 6.156°W). Las horas están en hora local de **Europe/Madrid**, con el cambio
 de hora de verano incluido.
 
-Última actualización: 01/01/2027 00:36.
+Última actualización: 02/01/2027 00:33.
 
 Si reutilizas estos datos, cita la fuente: *Estación meteorológica EB7BWD (PWS ICHICL111)*.
 
@@ -14,8 +14,8 @@ Si reutilizas estos datos, cita la fuente: *Estación meteorológica EB7BWD (PWS
 ```
 datos/
 ├── README.md                     este documento
-├── resumen_diario_2026.csv       una fila por día (lo más cómodo para analizar)
-└── 2026/
+├── resumen_diario_2027.csv       una fila por día (lo más cómodo para analizar)
+└── 2027/
     └── 07/
         ├── 01.csv                registros del 1 de julio, cada ~5 minutos
         └── 02.json               solo resumen del 2 de julio (si ese día no hay registros)
@@ -64,7 +64,7 @@ Contienen los máximos (`high`), mínimos (`low`) y medias (`average`) del día:
 
 ```json
 {
-  "date": "2026-07-02",
+  "date": "2027-07-02",
   "type": "summary_only",
   "data": {
     "Temperature":   {"high": "31.2 °C", "low": "19.8 °C", "average": "24.9 °C"},
@@ -133,11 +133,11 @@ se lea como decimal.
 import pandas as pd
 
 # Resumen diario de un año
-resumen = pd.read_csv("resumen_diario_2026.csv", parse_dates=["fecha"])
+resumen = pd.read_csv("resumen_diario_2027.csv", parse_dates=["fecha"])
 print(resumen[["fecha", "temp_max", "temp_min", "precipitacion"]].head())
 
 # Registros de un día: hay que quitar las unidades de cada valor
-dia = pd.read_csv("2026/07/01.csv")
+dia = pd.read_csv("2027/07/01.csv")
 dia["Temperature"] = dia["Temperature"].str.extract(r"(-?\d+\.?\d*)", expand=False).astype(float)
 ```
 
@@ -166,7 +166,7 @@ Cuando no hay datos de esta estación, o tenía un sensor averiado, se han usado
 
 | Desde | Hasta | Cuánto |
 |---|---|---|
-| 2026-12-27 | 2026-12-31 | En parte |
+| 2026-12-27 | 2027-01-01 | En parte |
 | 2026-12-14 | 2026-12-17 | Día entero |
 | 2026-12-13 | 2026-12-13 | En parte |
 | 2026-10-11 | 2026-10-12 | En parte |
